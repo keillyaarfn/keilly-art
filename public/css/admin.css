@@ -1,0 +1,11 @@
+/* Tambahan khusus halaman admin */
+.form-select { background-color: var(--abu-gelap); border: 1px solid var(--abu-garis); color: var(--teks); }
+.form-select:focus { background-color: var(--abu-gelap); color: var(--teks); border-color: var(--gold); box-shadow: none; }
+.form-select.is-invalid { border-color: #dc3545; }
+.thumb { width: 56px; height: 56px; object-fit: cover; border-radius: 0.35rem; border: 1px solid var(--abu-garis); }
+.thumb-round { border-radius: 50%; }
+.pagination { --bs-pagination-bg: var(--abu-gelap); --bs-pagination-border-color: var(--abu-garis);
+  --bs-pagination-color: var(--gold); --bs-pagination-active-bg: var(--gold);
+  --bs-pagination-active-border-color: var(--gold); --bs-pagination-active-color: var(--hitam);
+  --bs-pagination-hover-bg: var(--abu-garis); --bs-pagination-hover-color: var(--gold);
+  --bs-pagination-disabled-bg: var(--abu-gelap); }

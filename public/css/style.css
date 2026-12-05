@@ -1,0 +1,108 @@
+/* Warna utama website (dipakai ulang lewat var) */
+:root {
+  --hitam: #0d0d0d;
+  --abu-gelap: #1c1c1c;
+  --abu-garis: #2e2e2e;
+  --gold: #c9a24d;
+  --teks: #f5f5f5;
+  --teks-abu: #b5b5b5;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+body {
+  background-color: var(--hitam);
+  color: var(--teks);
+  font-family: 'Jost', sans-serif;
+}
+
+h1, h2, h3, h4, h5, .logo { font-family: 'Cormorant Garamond', serif; font-weight: 600; }
+
+/* Bootstrap memakai .text-secondary untuk abu-abu; kita terangkan agar mudah dibaca */
+.text-secondary { color: var(--teks-abu) !important; }
+.gold { color: var(--gold); }
+
+/* Navbar */
+.navbar-noire { background-color: var(--hitam); border-bottom: 1px solid var(--abu-garis); }
+.navbar-noire .nav-link { color: var(--teks-abu); }
+.navbar-noire .nav-link:hover, .navbar-noire .nav-link.active { color: var(--gold); }
+.logo { font-size: 1.7rem; letter-spacing: 0.15em; color: var(--gold); }
+.logo-sub { font-size: 0.65rem; letter-spacing: 0.3em; color: var(--teks-abu); }
+.badge-gold { background-color: var(--gold); color: var(--hitam); }
+
+/* Judul bagian + garis emas kecil */
+.section-title { font-size: 2.3rem; }
+.garis-gold { width: 60px; height: 2px; background-color: var(--gold); margin-top: 0.5rem; }
+.hero-img { box-shadow: none; }
+
+/* Tombol gold */
+.btn-gold { background-color: var(--gold); border-color: var(--gold); color: var(--hitam); font-weight: 500; }
+.btn-gold:hover { background-color: #dcb862; border-color: #dcb862; color: var(--hitam); }
+.btn-outline-gold { border-color: var(--gold); color: var(--gold); }
+.btn-outline-gold:hover { background-color: var(--gold); color: var(--hitam); }
+
+/* Card produk */
+.card-noire { background-color: var(--abu-gelap); border: 1px solid var(--abu-garis); border-radius: 0.5rem; overflow: hidden; }
+.card-noire .card-img-top { aspect-ratio: 4 / 5; object-fit: cover; }
+.card-title { font-size: 1.5rem; }
+.harga { color: var(--gold); font-size: 1.2rem; font-weight: 500; }
+
+/* Form: input gelap dengan teks terang */
+.form-control { background-color: var(--abu-gelap); border: 1px solid var(--abu-garis); color: var(--teks); }
+.form-control:focus { background-color: var(--abu-gelap); color: var(--teks); border-color: var(--gold); box-shadow: none; }
+.form-control::placeholder { color: #8a8a8a; }
+.form-label { color: var(--teks); }
+
+/* Modal dan notifikasi */
+.modal-noire { background-color: var(--abu-gelap); border: 1px solid var(--abu-garis); }
+.modal-noire .modal-header, .modal-noire .modal-footer { border-color: var(--abu-garis); }
+.toast-noire { background-color: var(--abu-gelap); color: var(--teks); border: 1px solid var(--gold); }
+
+/* Footer */
+.footer-noire { background-color: #080808; }
+.garis-footer { border-color: var(--gold); opacity: 0.4; }
+
+
+/* Menu navbar yang sedang aktif */
+.navbar-noire .nav-link.active {
+  color: var(--gold) !important;
+  position: relative;
+}
+
+/* Garis gold di bawah menu aktif */
+.navbar-noire .nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 10%;
+  bottom: 4px;
+  width: 80%;
+  height: 2px;
+  background-color: var(--gold);
+  border-radius: 2px;
+}
+
+/* Perubahan warna saat menu diarahkan kursor */
+.navbar-noire .nav-link:hover {
+  color: var(--gold);
+  transition: color 0.3s ease;
+}
+
+/* Supaya garis aktif tidak mengganggu tampilan di HP */
+@media (max-width: 991.98px) {
+  .navbar-noire .nav-link.active::after {
+    left: 0;
+    width: 40px;
+    bottom: 0;
+  }
+}
+
+/* ===== Tambahan untuk Laravel ===== */
+.card-auth { background-color: var(--abu-gelap); border: 1px solid var(--abu-garis); border-radius: 0.5rem; }
+.form-control.is-invalid { border-color: #dc3545; }
+.alert { border-radius: 0.5rem; }
+.sidebar-admin { background-color: #080808; border-right: 1px solid var(--abu-garis); min-height: 100vh; }
+.sidebar-admin .nav-link { color: var(--teks-abu); }
+.sidebar-admin .nav-link:hover, .sidebar-admin .nav-link.active { color: var(--gold); }
+.stat-card { background-color: var(--abu-gelap); border: 1px solid var(--abu-garis); border-radius: 0.5rem; padding: 1.25rem; }
+.stat-card .angka { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; color: var(--gold); }
+.table { --bs-table-bg: transparent; }
